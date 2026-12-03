@@ -42,7 +42,7 @@ export function About() {
                 Stony Brook University
               </div>
               <div className="font-body text-sm text-gray-500">
-                Biochemistry, B.S.
+                Biochemistry, B.S. · 2026
               </div>
               <div className="font-body text-sm text-accent font-semibold">
                 3.71 GPA · Magna Cum Laude
@@ -69,7 +69,7 @@ export function About() {
                   Stony Brook University
                 </div>
                 <div className="font-body text-xs text-gray-500">
-                  Biochemistry, B.S. · 3.71 GPA · Magna Cum Laude
+                  Biochemistry, B.S. 2026 · 3.71 GPA · Magna Cum Laude
                 </div>
               </div>
             </div>

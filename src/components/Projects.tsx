@@ -75,7 +75,7 @@ const projects: ProjectData[] = [
   title: '19V Capital: Multi-Asset Strategy Research Platform',
   anchorMetric: '100+ strategies tested · nearly 90% rejected',
   description:
-  'Built a research process at 19V Capital that tests trading strategies across futures, crypto, and prediction markets. Evaluated 100+ strategies under pass/fail rules set before seeing results, rejecting nearly 90% and advancing the rest to paper or live tracking. Found 4 cases where a losing strategy looked profitable because the test used information not yet available at the time of the trade, and built automatic checks so the same mistake could not recur. Consolidated 170+ datasets spanning 15+ years of futures, interest rates, news events, and prediction-market odds into one shared source, and built Claude Code agents that automate repetitive screening steps, saving hours per strategy reviewed.',
+  'Built a research process at 19V Capital that tests trading strategies across futures, crypto, and prediction markets. Evaluated 100+ strategies under pass/fail rules set before seeing results, rejecting nearly 90% and advancing the rest to further testing. Found 4 cases where a losing strategy looked profitable because the test used information not yet available at the time of the trade, and built automatic checks so the same mistake could not recur. Consolidated 170+ datasets spanning 15+ years of futures, interest rates, news events, and prediction-market odds into one shared source, and built Claude Code agents that automate repetitive screening steps, saving 2 hours per strategy reviewed.',
   metrics: [
   '100+ strategies tested',
   'nearly 90% rejected',
@@ -101,7 +101,7 @@ const projects: ProjectData[] = [
   },
   {
     title: 'Hypothesis Outcomes',
-    caption: 'Of 100+ strategies tested, nearly 90% have been rejected and the rest advanced to paper or live tracking. Common kill patterns include realized-disruption signals already priced into the futures, single-grid-point reanalysis that turns out to be noise rather than weather, and cumulative-event triggers that fire after spot news has already moved. The rejection rate is the point: the gates exist to remove placebos before they cost money.',
+    caption: 'Of 100+ strategies tested, nearly 90% have been rejected and the rest advanced to further testing. Common kill patterns include realized-disruption signals already priced into the futures, single-grid-point reanalysis that turns out to be noise rather than weather, and cumulative-event triggers that fire after spot news has already moved. The rejection rate is the point: the gates exist to remove placebos before they cost money.',
     image: quantOutcomes
   },
   {
@@ -113,20 +113,20 @@ const projects: ProjectData[] = [
 },
 {
   title: 'Hudson Yards: Ground Floor Space Programming',
-  anchorMetric: '144,000 SF · 5+ design cycles',
+  anchorMetric: '144,000 SF · weekly mentor reviews',
   description:
-  'As a project management intern on a 4-intern team, drafted ground-floor space allocation in AutoCAD for a 144,000 SF mixed-use tower in Hudson Yards, working around fixed plumbing and structural constraints. Coordinated layout revisions across HVAC, structural, and architectural disciplines through 5+ design cycles, and the layout recommendations were adopted into the final design.',
+  'As a project management intern on a 4-intern team, drafted ground-floor space allocation in AutoCAD for a 144,000 SF mixed-use tower in Hudson Yards, working around fixed plumbing and structural constraints. Revised the layout weekly, incorporating feedback from industry mentors across specialties.',
   metrics: [
   '144,000 SF',
-  '5+ design cycles',
-  '3 engineering disciplines',
-  'Adopted into final design'],
+  '4-intern team',
+  'Weekly mentor reviews',
+  'AutoCAD'],
 
   illustration: <FloorPlanSVG />,
   slides: [
   {
     title: '144,000 SF Mixed-Use Tower',
-    caption: 'Drafted ground-floor space allocation in AutoCAD for a 144,000 SF mixed-use tower in Hudson Yards, fitting vendor, grocery, and MEP needs around a fixed structural grid. Coordinated layout revisions across HVAC, structural, and architectural disciplines through 5+ design cycles.',
+    caption: 'Drafted ground-floor space allocation in AutoCAD for a 144,000 SF mixed-use tower in Hudson Yards, fitting vendor, grocery, and MEP needs around a fixed structural grid. Revised the layout each week based on feedback from industry mentors across specialties.',
     image: floorPlanOriginal
   },
   {

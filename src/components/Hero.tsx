@@ -78,7 +78,7 @@ export function Hero() {
               <motion.div animate={{ y: [0, -6, 0] }} transition={{ duration: 4, repeat: Infinity, ease: 'easeInOut', delay: 1.5 }}>
                 <p className="font-body text-xs text-gray-400 uppercase tracking-wider">Hudson Yards</p>
                 <p className="font-display text-2xl font-bold text-accent">144K SF</p>
-                <p className="font-body text-[10px] text-gray-400">mixed-use tower · 5+ design cycles</p>
+                <p className="font-body text-[10px] text-gray-400">mixed-use tower · ground floor plan</p>
               </motion.div>
             </motion.div>
             <motion.div

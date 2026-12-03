@@ -24,7 +24,7 @@ const skillCategories: SkillCategory[] = [
       { name: 'Market Research', evidence: 'TrackRx · competitor research to validate the gap' },
       { name: 'User Interviews', evidence: 'TrackRx · tester feedback drove distance, NCLEX, and retake features' },
       { name: 'Product Requirements (PRD)' },
-      { name: 'Stakeholder Management', evidence: 'Hudson Yards · coordinated 3 engineering disciplines weekly' },
+      { name: 'Stakeholder Management', evidence: 'Hudson Yards · weekly reviews with industry mentors' },
       { name: 'A/B Testing', evidence: 'Math Ghost · hook, length & cadence testing' },
       { name: 'Hypothesis Testing', evidence: '19V Capital · pre-registered backtests' },
       { name: 'Operations', evidence: 'Clinic · scheduling, insurance, inventory, patient flow' },
